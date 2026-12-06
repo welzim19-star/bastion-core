@@ -104,18 +104,6 @@ flowchart TD
 
 ---
 
-## 📊 Especificações Técnicas & Benchmarks
-
-| Métrica | Benchmark Mensurado / Valor | Padrão de Engenharia |
-| :--- | :---: | :---: |
-| **Latência de Varredura de Sub-rede (/24)** | **< 1,8 segundos (254 hosts)** | Lotes Concorrentes (`max_workers=30`) |
-| **Verificação de Trilha de Auditoria** | **Varredura Contínua O(N)** | Validação Criptográfica em Cadeia |
-| **Consumo de Memória (Ocioso / Carga)** | **< 28 MB / < 45 MB** | Daemon Leve para Sistemas Embarcados |
-| **Sobrecarga de Persistência** | **< 0,4 ms / registro** | SQLite Write-Ahead Logging (WAL) |
-| **Cobertura de Testes Unitários** | **13 Testes Unitários (100% de Aprovação)** | Mocks Sintéticos Isolados |
-
----
-
 ## 🚀 Execução & Verificação
 
 ### Requisitos
