@@ -104,18 +104,6 @@ flowchart TD
 
 ---
 
-## 📊 Technical Specifications & Benchmarks
-
-| Metric | Measured Benchmark / Value | Engineering Standard |
-| :--- | :---: | :---: |
-| **Subnet Sweep Latency (/24)** | **< 1.8 seconds (254 hosts)** | Concurrent Batching (`max_workers=30`) |
-| **Audit Ledger Verification** | **O(N) Streaming Pass** | Cryptographic Chain Validation |
-| **Memory Footprint (Idle / Active)** | **< 28 MB / < 45 MB** | Lightweight Embedded-Grade Daemon |
-| **Persistence Overhead** | **< 0.4 ms / device write** | SQLite Write-Ahead Logging (WAL) |
-| **Unit Test Coverage** | **13 Automated Unit Tests (100% Pass)** | Isolated Synthetic Mocks |
-
----
-
 ## 🚀 Execution & Verification
 
 ### Requirements
